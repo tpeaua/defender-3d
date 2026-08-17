@@ -46,6 +46,4 @@ abduct them; if a Lander carries a humanoid up to the top of the sky it becomes 
 
 ## Running
 
-Open `game.html` (or the meridian-generated `build/index.html`) in any modern
-browser. The game loads three.js from a CDN, so it needs a network connection on
-first load.
+Open `game.html` in any modern browser. The game loads three.js from a CDN, so it needs a network connection on first load.
